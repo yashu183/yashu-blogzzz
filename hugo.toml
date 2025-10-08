@@ -1,0 +1,39 @@
+baseURL = 'https://blog.yashu.fun'
+languageCode = 'en-us'
+title = 'Yashu Blogzzz'
+theme = 'papermod'
+
+disqusShortname = "blog-yashu-fun"
+
+[[menu.main]]
+name = "Archive"
+url = "/archives/"
+weight = 10
+
+[params.homeInfoParams]
+Title = "Hi there! 👋 "
+Content = """
+Welcome to my personal blogging site!
+- I am a Software Engineer by day and mostly saving Chennai or Kadapa [my home town] at nights cozz.. I’m **Batman**!! 🦇.
+- I have around 4 years of experience and I love to write about my experiences and share my knowledge with the world.
+- I also run some other services on [yashu.fun](https://yashu.fun). All are running on Raspberry PI.
+"""
+
+[[params.socialIcons]]
+name = "github"
+url = "https://github.com/yashu183"
+
+[[params.socialIcons]]
+name = "twitter"
+url = "https://x.com/14491Yashu"
+
+[params]
+ShowShareButtons = true
+ShowReadingTime = true
+ShowToc = true
+TocOpen = false
+ShowBreadCrumbs = true
+ShowCodeCopyButtons = true
+ShowPostNavLinks = true
+comments = true
+
